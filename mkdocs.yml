@@ -1,0 +1,6 @@
+site_name: CRM for Small Teams
+site_description: A practical field guide to planning a simple CRM for a team of 2 to 20 people.
+nav:
+  - Home: index.md
+  - Choosing your records: records.md
+  - Building the first version: build.md
